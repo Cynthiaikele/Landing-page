@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Purity World | Premium Kitchen Equipments</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    .hero-bg {
+      background-image: linear-gradient(rgba(74, 112, 67, 0.85), rgba(74, 112, 67, 0.85)), 
+                        url('https://images.unsplash.com/photo-1600585154340-be6161a56a9c?q=80&w=2070');
+      background-size: cover;
+      background-position: center;
+    }
+    .product-card {
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .product-card:hover {
+      transform: translateY(-12px);
+      box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.2);
+    }
+    .whatsapp-float {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      z-index: 50;
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.08); }
+    }
+  </style>
+</head>
+<body class="font-sans bg-zinc-50">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <div class="w-11 h-11 bg-[#4a7043] rounded-2xl flex items-center justify-center">
+          <i class="fa-solid fa-utensils text-white text-3xl"></i>
+        </div>
+        <div>
+          <h1 class="text-3xl font-bold tracking-tighter text-gray-900">Purity World</h1>
+          <p class="text-xs text-[#4a7043] -mt-1 font-medium">PREMIUM KITCHEN EQUIPMENTS</p>
+        </div>
+      </div>
+      
+      <div class="hidden md:flex items-center gap-8 text-gray-700 font-medium">
+        <a href="#" class="hover:text-[#4a7043] transition">Solar Freezers</a>
+        <a href="#" class="hover:text-[#4a7043] transition">Blenders</a>
+        <a href="#" class="hover:text-[#4a7043] transition">Doughnut Makers</a>
+        <a href="#" class="hover:text-[#4a7043] transition">Shop All</a>
+      </div>
+      
+      <a href="tel:08065483256" class="flex items-center gap-2 bg-[#4a7043] text-white px-6 py-3 rounded-2xl font-semibold hover:bg-[#3d5c38] transition">
+        <i class="fa-solid fa-phone"></i>
+        <span>08065483256</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero Section with Beautiful Blender -->
+  <section class="hero-bg h-screen flex items-center text-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="max-w-2xl">
+        <div class="inline-flex items-center gap-2 bg-white/20 backdrop-blur-md px-6 py-2.5 rounded-full text-sm mb-6">
+          <span class="w-2.5 h-2.5 bg-[#c26d4f] rounded-full animate-pulse"></span>
+          Premium Kitchen Solutions
+        </div>
+        
+        <h2 class="text-6xl md:text-7xl font-bold leading-none tracking-tighter mb-6">
+          Beautiful &amp; Powerful<br>
+          <span class="text-[#c26d4f]">Kitchen Equipments</span>
+        </h2>
+        
+        <p class="text-xl text-emerald-100 mb-10">
+          From stunning high-speed blenders to solar freezers, doughnut makers and more — built for performance and elegance.
+        </p>
+        
+        <div class="flex flex-wrap gap-4">
+          <a href="#products" class="bg-white text-[#4a7043] hover:bg-[#c26d4f] hover:text-white px-9 py-4 rounded-2xl font-semibold text-lg transition flex items-center gap-3">
+            Shop Premium Blenders
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="tel:08065483256" class="border-2 border-white/80 hover:bg-white/10 px-8 py-4 rounded-2xl font-semibold text-lg transition">
+            Call 08065483256
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-5xl font-bold text-gray-900">Featured Kitchen Equipments</h2>
+        <p class="text-gray-600 mt-3 text-lg">Beautiful designs. Powerful performance.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+
+        <!-- Solar Freezer -->
+        <div class="product-card bg-white border border-gray-100 rounded-3xl overflow-hidden">
+          <div class="h-64 bg-zinc-100 flex items-center justify-center p-6">
+            <img 
+  src="https://m.media-amazon.com/images/I/71hqg6nuK6L._AC_UF894,1000_QL80_FMwebp_.jpg" 
+  alt="Solar Chest Freezer" 
+  class="max-h-full object-contain rounded-xl"
+  loading="lazy">
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-xl">Solar Powered Chest Freezer</h3>
+            <p class="text-[#4a7043] text-sm">200-300L with Solar Panel</p>
+            <div class="mt-5 flex justify-between items-end">
+              <div>
+                <span class="text-3xl font-bold text-gray-900">₦685,000</span>
+                <p class="text-xs text-gray-500">Starting from</p>
+              </div>
+              <button onclick="window.open('https://wa.me/2348065483256', '_blank')" 
+                      class="bg-[#4a7043] hover:bg-[#3d5c38] text-white px-7 py-3 rounded-2xl text-sm font-medium transition">
+                Buy on WhatsApp
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Beautiful High-Speed Blender -->
+        <div class="product-card bg-white border border-gray-100 rounded-3xl overflow-hidden">
+          <div class="h-64 bg-zinc-100 flex items-center justify-center p-6">
+            <img src="https://m.media-amazon.com/images/I/41SUMlVGJyL._AC_US1000_.jpg" 
+                 alt="Professional High-Speed Blender" class="max-h-full object-contain rounded-xl">
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-xl text-[#c26d4f]">Professional High-Speed Blender</h3>
+            <p class="text-[#4a7043] text-sm">8500W • Multi-function • Beautiful Design</p>
+            <div class="mt-5 flex justify-between items-end">
+              <div>
+                <span class="text-3xl font-bold text-gray-900">₦52,000</span>
+                <p class="text-xs text-gray-500">Starting from</p>
+              </div>
+              <button onclick="window.open('https://wa.me/2348065483256', '_blank')" 
+                      class="bg-[#4a7043] hover:bg-[#3d5c38] text-white px-7 py-3 rounded-2xl text-sm font-medium transition">
+                Buy on WhatsApp
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doughnut Maker -->
+        <div class="product-card bg-white border border-gray-100 rounded-3xl overflow-hidden">
+          <div class="h-64 bg-zinc-100 flex items-center justify-center p-6">
+            <img src="https://ng.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/22/1713414/1.jpg?4038" 
+                 alt="Electric Doughnut Maker" class="max-h-full object-contain rounded-xl">
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-xl">Electric Doughnut Maker</h3>
+            <p class="text-[#4a7043] text-sm">Makes 7-12 perfect doughnuts</p>
+            <div class="mt-5 flex justify-between items-end">
+              <div>
+                <span class="text-3xl font-bold text-gray-900">₦38,500</span>
+                <p class="text-xs text-gray-500">Starting from</p>
+              </div>
+              <button onclick="window.open('https://wa.me/2348065483256', '_blank')" 
+                      class="bg-[#4a7043] hover:bg-[#3d5c38] text-white px-7 py-3 rounded-2xl text-sm font-medium transition">
+                Buy on WhatsApp
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Air Fryer -->
+        <div class="product-card bg-white border border-gray-100 rounded-3xl overflow-hidden">
+          <div class="h-64 bg-zinc-100 flex items-center justify-center p-6">
+            <img src="https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/43/7146614/1.jpg?5919" 
+                 alt="Digital Air Fryer" class="max-h-full object-contain rounded-xl">
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-xl">Digital Air Fryer</h3>
+            <p class="text-[#4a7043] text-sm">Healthy cooking • Large capacity</p>
+            <div class="mt-5 flex justify-between items-end">
+              <div>
+                <span class="text-3xl font-bold text-gray-900">₦45,000</span>
+                <p class="text-xs text-gray-500">Starting from</p>
+              </div>
+              <button onclick="window.open('https://wa.me/2348065483256', '_blank')" 
+                      class="bg-[#4a7043] hover:bg-[#3d5c38] text-white px-7 py-3 rounded-2xl text-sm font-medium transition">
+                Buy on WhatsApp
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/2348065483256" target="_blank" 
+     class="whatsapp-float bg-[#25D366] hover:bg-[#20ba5a] text-white w-16 h-16 rounded-full flex items-center justify-center shadow-2xl text-4xl">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Footer -->
+  <footer class="bg-zinc-900 text-gray-400 py-16">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <div class="flex items-center justify-center gap-3 mb-6">
+        <div class="w-10 h-10 bg-[#4a7043] rounded-2xl flex items-center justify-center">
+          <i class="fa-solid fa-utensils text-white text-2xl"></i>
+        </div>
+        <h3 class="text-3xl font-bold text-white">Purity World</h3>
+      </div>
+      <p class="max-w-md mx-auto">Premium Solar Freezers • Beautiful Blenders • Doughnut Makers • Air Fryers & More</p>
+      
+      <div class="mt-10 flex justify-center gap-8 text-3xl">
+        <a href="https://facebook.com/purityappliances" target="_blank" class="hover:text-[#c26d4f]"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" class="hover:text-[#c26d4f]"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://wa.me/2348065483256" class="hover:text-[#c26d4f]"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+      
+      <div class="mt-12 text-xs opacity-60">
+        © 2026 Purity World • Onitsha, Anambra State, Nigeria
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
